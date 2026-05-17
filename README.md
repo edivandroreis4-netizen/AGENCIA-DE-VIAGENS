@@ -93,7 +93,7 @@ Projeto publicado utilizando:
 ## Link do projeto
 
 ```bash
-https://seu-link.vercel.app
+https://agencia-de-viagens-lovat-one.vercel.app/
 ```
 
 ---
